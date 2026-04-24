@@ -47,4 +47,7 @@ This project utilizes **GitHub Actions** to ensure code quality and build stabil
 ---
 
 ##  Video Presentation
+https://youtu.be/2DI1X5_3YBg
 
+## Refrences 
+Reference listBloominBinary --Web & Mobile Dev (2025). FLASHCARD QUIZ GAME. [online] YouTube. Available at: https://www.youtube.com/watch?v=8SMY3JOqBdg [Accessed 24 Apr. 2026].Kevin Stratvert (2024). How to Screen Record on Laptop (2025). [online] YouTube. Available at: https://www.youtube.com/watch?v=PJB7pM5bvNI.Sharepoint.com. (2026). Sign in to your account. [online] Available at: https://advtechonline.sharepoint.com/:w:/r/sites/TertiaryStudents/_layouts/15/Doc.aspx?sourcedoc=%7BCA5A47EE-F107-44AD-AB60-6E296E0B3EAE%7D&file=IMAD5112MM.docx&action=default&mobileredirect=true.
