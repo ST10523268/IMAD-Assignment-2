@@ -1,0 +1,45 @@
+package com.example.flashcardgame
+
+import android.os.Bundle
+import android.widget.Button
+import android.widget.TextView
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+
+class ScoreScreen : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_score_screen)
+
+        // Find views by their IDs
+        val txtFinalScore = findViewById<TextView>(R.id.txtFinalScore)
+        val txtPersonalFeedback = findViewById<TextView>(R.id.txtPersonalFeedback)
+        val btnReview = findViewById<Button>(R.id.btnReview)
+
+        // Retrieve the score from the intent
+        val userScore = intent.getIntExtra("USER_SCORE", 0)
+        val maxScore = intent.getIntExtra("MAX_SCORE", 5)
+
+        // Display the score
+        txtFinalScore.text = "Score: $userScore / $maxScore"
+
+        // Personalized feedback logic based on performance
+        when {
+            userScore == maxScore -> {
+                txtPersonalFeedback.text = "Master Hacker! Perfect score!"
+            }
+            userScore >= (maxScore / 2) -> {
+                txtPersonalFeedback.text = "Great job! You know your hacks."
+            }
+            else -> {
+                txtPersonalFeedback.text = "Stay Safe Online! Keep practicing."
+            }
+        }
+
+        // Review Button functionality
+        btnReview.setOnClickListener {
+            Toast.makeText(this, "The review feature is under maintenance!", Toast.LENGTH_LONG).show()
+        }
+    }
+}
